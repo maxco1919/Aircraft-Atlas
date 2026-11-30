@@ -15,6 +15,8 @@
 
 `release/飞机百科.apk`（约 1.3 MB，包名 `com.aircraftatlas.app`，minSdk 24 / targetSdk 34）是把 `dist/` 整套打包进 `android/assets/www`、由原生 WebView 加载的离线应用：装好后不需要网络，也不依赖任何服务器。
 
+📥 [直接下载 APK](https://raw.githubusercontent.com/maxco1919/Aircraft-Atlas/main/release/%E9%A3%9E%E6%9C%BA%E7%99%BE%E7%A7%91.apk)（手机打开此链接即可下载安装）
+
 ```bash
 bash android/build-apk.sh                    # 构建网页 + 打包签名
 SKIP_WEB_BUILD=1 bash android/build-apk.sh   # 复用现有 dist，只打包
