@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <rect width="640" height="480" fill="#ebe6d8" />
+  <g fill="#3b6390" opacity="0.55">
+    <path d="M180 250l180-24 40-78h28l-14 72 96-14 14 22-108 30 10 76h-26l-42-66-118 22z" />
+  </g>
+  <text x="320" y="400" text-anchor="middle" font-family="Microsoft YaHei, sans-serif" font-size="24" fill="#4b5d3a">暂无插图</text>
+</svg>

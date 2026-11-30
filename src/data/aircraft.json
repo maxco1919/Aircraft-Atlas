@@ -1,0 +1,3022 @@
+[
+  {
+    "id": "wright-flyer-1903",
+    "name": "莱特飞行者一号",
+    "nativeName": "Wright Flyer",
+    "country": "USA",
+    "year": 1903,
+    "endYear": 1908,
+    "role": "pioneer",
+    "status": "retired",
+    "tier": "A",
+    "built": 1,
+    "performance": {
+      "maxSpeedKmh": 48,
+      "rangeKm": 1,
+      "ceilingM": 30,
+      "climbMs": 0.3,
+      "thrustToWeight": 0.03
+    },
+    "powerplant": {
+      "name": "莱特直列四缸活塞",
+      "count": 1,
+      "powerHp": 12
+    },
+    "armament": {},
+    "weight": {
+      "emptyKg": 274,
+      "maxTakeoffKg": 340
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 12.3,
+      "lengthM": 6.4,
+      "heightM": 2.8
+    },
+    "features": [
+      "人类首次有动力、可操纵的持续飞行",
+      "前升降舵＋后推进螺旋桨的鸭式布局",
+      "帆布蒙皮木质骨架"
+    ],
+    "image": {
+      "path": "images/planes/wright-flyer-1903.webp",
+      "caption": "莱特飞行者一号 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Wright_Flyer",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Wright Flyer",
+        "url": "https://en.wikipedia.org/wiki/Wright_Flyer"
+      }
+    ],
+    "description": "1903 年 12 月 17 日在基蒂霍克完成 12 秒、36 米的首飞，航空时代由此开始。"
+  },
+  {
+    "id": "bleriot-xi-1909",
+    "name": "布莱里奥 XI",
+    "nativeName": "Blériot XI",
+    "country": "FRA",
+    "year": 1909,
+    "role": "pioneer",
+    "status": "retired",
+    "tier": "B",
+    "built": 100,
+    "performance": {
+      "maxSpeedKmh": 75,
+      "cruiseKmh": 60,
+      "rangeKm": 250,
+      "ceilingM": 1000,
+      "climbMs": 1.2,
+      "thrustToWeight": 0.06
+    },
+    "powerplant": {
+      "name": "安扎尼三缸风扇发动机",
+      "count": 1,
+      "powerHp": 25
+    },
+    "armament": {},
+    "weight": {
+      "emptyKg": 230,
+      "maxTakeoffKg": 320
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 7.8,
+      "lengthM": 7.6,
+      "heightM": 2.7
+    },
+    "features": [
+      "首次飞越英吉利海峡（1909）",
+      "单翼＋拉进式螺旋桨布局",
+      "早期航空普及的模板机型"
+    ],
+    "image": {
+      "path": "images/planes/bleriot-xi-1909.webp",
+      "caption": "布莱里奥 XI · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Bl%C3%A9riot_XI",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Blériot XI",
+        "url": "https://en.wikipedia.org/wiki/Bl%C3%A9riot_XI"
+      }
+    ],
+    "description": "路易·布莱里奥驾驶它用 37 分钟横渡英吉利海峡，证明飞机具备实用航程。"
+  },
+  {
+    "id": "sopwith-camel-1917",
+    "name": "索普威思「骆驼」",
+    "nativeName": "Sopwith Camel",
+    "country": "GBR",
+    "year": 1917,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 5490,
+    "performance": {
+      "maxSpeedKmh": 185,
+      "cruiseKmh": 160,
+      "rangeKm": 485,
+      "ceilingM": 5800,
+      "climbMs": 5.1,
+      "thrustToWeight": 0.1
+    },
+    "powerplant": {
+      "name": "克莱盖特 9J 转子发动机",
+      "count": 1,
+      "powerHp": 130
+    },
+    "armament": {
+      "guns": "2 × 7.7mm 维克斯机枪",
+      "gunCaliberMm": 7.7
+    },
+    "weight": {
+      "emptyKg": 420,
+      "maxTakeoffKg": 659
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 8.5,
+      "lengthM": 5.7,
+      "heightM": 2.6
+    },
+    "features": [
+      "击落敌机数量最多的一战战斗机",
+      "转子发动机带来强烈的陀螺效应",
+      "机枪同步射击装置穿过螺旋桨"
+    ],
+    "image": {
+      "path": "images/planes/sopwith-camel-1917.webp",
+      "caption": "索普威思「骆驼」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Sopwith_Camel",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Sopwith Camel",
+        "url": "https://en.wikipedia.org/wiki/Sopwith_Camel"
+      }
+    ],
+    "description": "一战协约国主力战斗机，共取得约 1294 个战果；操纵灵敏但对新手极不友好。"
+  },
+  {
+    "id": "fokker-dr1-1917",
+    "name": "福克 Dr.I 三翼机",
+    "nativeName": "Fokker Dr.I",
+    "country": "DEU",
+    "year": 1917,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "B",
+    "built": 320,
+    "performance": {
+      "maxSpeedKmh": 185,
+      "cruiseKmh": 150,
+      "rangeKm": 300,
+      "ceilingM": 6100,
+      "climbMs": 5.7,
+      "thrustToWeight": 0.14
+    },
+    "powerplant": {
+      "name": "上野 Oberursel Ur.II 转子发动机",
+      "count": 1,
+      "powerHp": 110
+    },
+    "armament": {
+      "guns": "2 × 7.92mm 施潘道机枪",
+      "gunCaliberMm": 7.92
+    },
+    "weight": {
+      "emptyKg": 406,
+      "maxTakeoffKg": 586
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 7.2,
+      "lengthM": 5.8,
+      "heightM": 2.95
+    },
+    "features": [
+      "三翼布局带来极高的爬升率与转向速度",
+      "红男爵里希特霍芬的座机",
+      "翼梁结构脆弱，曾多次空中折断"
+    ],
+    "image": {
+      "path": "images/planes/fokker-dr1-1917.webp",
+      "caption": "福克 Dr.I 三翼机 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Fokker_Dr.I",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Fokker Dr.I",
+        "url": "https://en.wikipedia.org/wiki/Fokker_Dr.I"
+      }
+    ],
+    "description": "为对抗英国三翼机而生，爬升与盘旋性能出色，是德国一战的标志性形象。"
+  },
+  {
+    "id": "ju-52-1932",
+    "name": "容克 Ju 52",
+    "nativeName": "Junkers Ju 52",
+    "country": "DEU",
+    "year": 1932,
+    "role": "transport",
+    "status": "retired",
+    "tier": "A",
+    "built": 4845,
+    "performance": {
+      "maxSpeedKmh": 265,
+      "cruiseKmh": 230,
+      "rangeKm": 1000,
+      "ceilingM": 5900,
+      "climbMs": 3.5,
+      "thrustToWeight": 0.09
+    },
+    "powerplant": {
+      "name": "宝马 132T 星型发动机",
+      "count": 3,
+      "powerHp": 725
+    },
+    "armament": {
+      "guns": "1 × 13mm + 2 × 7.92mm（军用型）",
+      "gunCaliberMm": 13,
+      "payloadKg": 1500
+    },
+    "weight": {
+      "emptyKg": 5720,
+      "maxTakeoffKg": 10500
+    },
+    "crew": {
+      "count": 3
+    },
+    "dimensions": {
+      "spanM": 29.2,
+      "lengthM": 18.9,
+      "heightM": 6.1
+    },
+    "features": [
+      "全金属波纹蒙皮结构",
+      "三发布局、短距起降能力出色",
+      "战前欧洲最普及的客货两用机"
+    ],
+    "image": {
+      "path": "images/planes/ju-52-1932.webp",
+      "caption": "容克 Ju 52 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Junkers_Ju_52",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Junkers Ju 52",
+        "url": "https://en.wikipedia.org/wiki/Junkers_Ju_52"
+      }
+    ],
+    "description": "以「铁安妮」之名闻名的三发运输机，既是战前民航主力，也是德军伞兵的空投平台。"
+  },
+  {
+    "id": "dc-3-1935",
+    "name": "道格拉斯 DC-3",
+    "nativeName": "Douglas DC-3",
+    "country": "USA",
+    "year": 1935,
+    "role": "airliner",
+    "status": "retired",
+    "tier": "A",
+    "built": 607,
+    "performance": {
+      "maxSpeedKmh": 346,
+      "cruiseKmh": 333,
+      "rangeKm": 2400,
+      "ceilingM": 7100,
+      "climbMs": 5.1,
+      "thrustToWeight": 0.11
+    },
+    "powerplant": {
+      "name": "莱特 R-1820 星型发动机",
+      "count": 2,
+      "powerHp": 1200
+    },
+    "armament": {},
+    "weight": {
+      "emptyKg": 7650,
+      "maxTakeoffKg": 11400
+    },
+    "crew": {
+      "count": 3
+    },
+    "dimensions": {
+      "spanM": 28.96,
+      "lengthM": 19.7,
+      "heightM": 5.2
+    },
+    "features": [
+      "首款能靠客运盈利的客机",
+      "军用型 C-47 产量超过 1 万架",
+      "至今仍有少量在货运航线服役"
+    ],
+    "image": {
+      "path": "images/planes/dc-3-1935.webp",
+      "caption": "道格拉斯 DC-3 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Douglas_DC-3",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Douglas DC-3",
+        "url": "https://en.wikipedia.org/wiki/Douglas_DC-3"
+      }
+    ],
+    "description": "1930 年代民航业的转折点，把跨州飞行从冒险变成日常通勤。"
+  },
+  {
+    "id": "bf-109g-1942",
+    "name": "梅塞施密特 Bf 109G",
+    "nativeName": "Messerschmitt Bf 109G",
+    "country": "DEU",
+    "year": 1942,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 33984,
+    "performance": {
+      "maxSpeedKmh": 640,
+      "cruiseKmh": 520,
+      "rangeKm": 850,
+      "ceilingM": 12000,
+      "climbMs": 17,
+      "thrustToWeight": 0.22
+    },
+    "powerplant": {
+      "name": "戴姆勒-奔驰 DB 605A",
+      "count": 1,
+      "powerHp": 1475
+    },
+    "armament": {
+      "guns": "1 × 20mm 机炮 + 2 × 13mm 机枪",
+      "gunCaliberMm": 20
+    },
+    "weight": {
+      "emptyKg": 2247,
+      "maxTakeoffKg": 3400
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 9.9,
+      "lengthM": 8.9,
+      "heightM": 2.6
+    },
+    "features": [
+      "产量最大的战斗机家族（约 3.4 万架）",
+      "Bf 109 系列包揽德军王牌多数战果",
+      "起落架轮距窄，起降事故率高"
+    ],
+    "image": {
+      "path": "images/planes/bf-109g-1942.webp",
+      "caption": "梅塞施密特 Bf 109G · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Messerschmitt Bf 109",
+        "url": "https://en.wikipedia.org/wiki/Messerschmitt_Bf_109"
+      }
+    ],
+    "description": "德国空军二战中坚，G 型换装更大功率发动机与增压座舱，高空性能显著提升。"
+  },
+  {
+    "id": "spitfire-mk9-1942",
+    "name": "超级马林「喷火」Mk IX",
+    "nativeName": "Supermarine Spitfire Mk IX",
+    "country": "GBR",
+    "year": 1942,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 20351,
+    "performance": {
+      "maxSpeedKmh": 656,
+      "cruiseKmh": 520,
+      "rangeKm": 756,
+      "ceilingM": 13100,
+      "climbMs": 19,
+      "thrustToWeight": 0.24
+    },
+    "powerplant": {
+      "name": "罗尔斯·罗伊斯「梅林」61",
+      "count": 1,
+      "powerHp": 1720
+    },
+    "armament": {
+      "guns": "2 × 20mm 机炮 + 4 × 7.7mm 机枪",
+      "gunCaliberMm": 20
+    },
+    "weight": {
+      "emptyKg": 2545,
+      "maxTakeoffKg": 3400
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 11.2,
+      "lengthM": 9.5,
+      "heightM": 3.9
+    },
+    "features": [
+      "椭圆机翼带来优异的盘旋性能",
+      "不列颠空战的象征",
+      "衍生型号多达 24 个主要型别"
+    ],
+    "image": {
+      "path": "images/planes/spitfire-mk9-1942.webp",
+      "caption": "超级马林「喷火」Mk IX · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Supermarine_Spitfire",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Supermarine Spitfire",
+        "url": "https://en.wikipedia.org/wiki/Supermarine_Spitfire"
+      }
+    ],
+    "description": "为对抗 Fw 190 而紧急推出的改进型，成为英军 1943 年后最均衡的制空战斗机。"
+  },
+  {
+    "id": "fw-190a-1941",
+    "name": "福克-沃尔夫 Fw 190A",
+    "nativeName": "Focke-Wulf Fw 190A",
+    "country": "DEU",
+    "year": 1941,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 20000,
+    "performance": {
+      "maxSpeedKmh": 656,
+      "cruiseKmh": 500,
+      "rangeKm": 800,
+      "ceilingM": 11400,
+      "climbMs": 15,
+      "thrustToWeight": 0.26
+    },
+    "powerplant": {
+      "name": "宝马 801D 星型发动机",
+      "count": 1,
+      "powerHp": 1700
+    },
+    "armament": {
+      "guns": "2 × 20mm 机炮 + 2 × 7.92mm 机枪",
+      "gunCaliberMm": 20
+    },
+    "weight": {
+      "emptyKg": 3200,
+      "maxTakeoffKg": 4400
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 10.5,
+      "lengthM": 9.0,
+      "heightM": 3.95
+    },
+    "features": [
+      "星型发动机风冷，抗弹损能力强",
+      "滚转率优于同期「喷火」",
+      "坚固耐用，可挂炸弹执行对地任务"
+    ],
+    "image": {
+      "path": "images/planes/fw-190a-1941.webp",
+      "caption": "福克-沃尔夫 Fw 190A · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Focke-Wulf_Fw_190",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Focke-Wulf Fw 190",
+        "url": "https://en.wikipedia.org/wiki/Focke-Wulf_Fw_190"
+      }
+    ],
+    "description": "1941 年亮相时全面压制英军战斗机，迫使英国加速推出「喷火」Mk IX。"
+  },
+  {
+    "id": "a6m2-1940",
+    "name": "三菱 A6M2 零式",
+    "nativeName": "Mitsubishi A6M2 Zero",
+    "country": "JPN",
+    "year": 1940,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 10939,
+    "performance": {
+      "maxSpeedKmh": 533,
+      "cruiseKmh": 400,
+      "rangeKm": 3105,
+      "ceilingM": 10000,
+      "climbMs": 15,
+      "thrustToWeight": 0.24
+    },
+    "powerplant": {
+      "name": "中岛「荣」12 星型发动机",
+      "count": 1,
+      "powerHp": 940
+    },
+    "armament": {
+      "guns": "2 × 20mm 机炮 + 2 × 7.7mm 机枪",
+      "gunCaliberMm": 20
+    },
+    "weight": {
+      "emptyKg": 1680,
+      "maxTakeoffKg": 2410
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 12.0,
+      "lengthM": 9.06,
+      "heightM": 3.05
+    },
+    "features": [
+      "极致减重换来惊人的航程与盘旋能力",
+      "无装甲、无自封油箱，生存性差",
+      "太平洋战争初期几乎无敌"
+    ],
+    "image": {
+      "path": "images/planes/a6m2-1940.webp",
+      "caption": "三菱 A6M2 零式 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Mitsubishi_A6M_Zero",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Mitsubishi A6M Zero",
+        "url": "https://en.wikipedia.org/wiki/Mitsubishi_A6M_Zero"
+      }
+    ],
+    "description": "为航母远程护航设计的轻型战斗机，以机动性换取防护，后期面对高速美机逐渐吃力。"
+  },
+  {
+    "id": "p-51d-1944",
+    "name": "北美 P-51D「野马」",
+    "nativeName": "North American P-51D Mustang",
+    "country": "USA",
+    "year": 1944,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 15586,
+    "performance": {
+      "maxSpeedKmh": 703,
+      "cruiseKmh": 580,
+      "rangeKm": 2660,
+      "ceilingM": 12800,
+      "climbMs": 16,
+      "thrustToWeight": 0.26
+    },
+    "powerplant": {
+      "name": "帕卡德 V-1650「梅林」",
+      "count": 1,
+      "powerHp": 1490
+    },
+    "armament": {
+      "guns": "6 × 12.7mm 勃朗宁机枪",
+      "gunCaliberMm": 12.7,
+      "hardpoints": 2,
+      "payloadKg": 450
+    },
+    "weight": {
+      "emptyKg": 3465,
+      "maxTakeoffKg": 4580
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 11.3,
+      "lengthM": 9.8,
+      "heightM": 4.1
+    },
+    "features": [
+      "层流翼＋梅林发动机，高速与航程兼得",
+      "可全程护航 B-17 深入德国本土",
+      "气泡座舱提供全向视野"
+    ],
+    "image": {
+      "path": "images/planes/p-51d-1944.webp",
+      "caption": "北美 P-51D「野马」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/North_American_P-51_Mustang",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: North American P-51 Mustang",
+        "url": "https://en.wikipedia.org/wiki/North_American_P-51_Mustang"
+      }
+    ],
+    "description": "换装英国梅林发动机后脱胎换骨，成为二战后期欧洲上空最强的远程护航战斗机。"
+  },
+  {
+    "id": "yak-3-1944",
+    "name": "雅克-3",
+    "nativeName": "Yakovlev Yak-3",
+    "country": "URS",
+    "year": 1944,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "B",
+    "built": 4848,
+    "performance": {
+      "maxSpeedKmh": 655,
+      "cruiseKmh": 500,
+      "rangeKm": 650,
+      "ceilingM": 10700,
+      "climbMs": 19,
+      "thrustToWeight": 0.3
+    },
+    "powerplant": {
+      "name": "克里莫夫 VK-105PF2",
+      "count": 1,
+      "powerHp": 1290
+    },
+    "armament": {
+      "guns": "1 × 20mm 机炮 + 2 × 12.7mm 机枪",
+      "gunCaliberMm": 20
+    },
+    "weight": {
+      "emptyKg": 2105,
+      "maxTakeoffKg": 2650
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 9.2,
+      "lengthM": 8.5,
+      "heightM": 2.4
+    },
+    "features": [
+      "低空缠斗性能极佳",
+      "结构轻巧、推重比高",
+      "被德军飞行员要求避免在低空与之交战"
+    ],
+    "image": {
+      "path": "images/planes/yak-3-1944.webp",
+      "caption": "雅克-3 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Yakovlev_Yak-3",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Yakovlev Yak-3",
+        "url": "https://en.wikipedia.org/wiki/Yakovlev_Yak-3"
+      }
+    ],
+    "description": "苏联轻型前线战斗机，在 3000 米以下空域对德军形成明显优势。"
+  },
+  {
+    "id": "me-262-1942",
+    "name": "梅塞施密特 Me 262",
+    "nativeName": "Messerschmitt Me 262",
+    "country": "DEU",
+    "year": 1942,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 1430,
+    "performance": {
+      "maxSpeedKmh": 900,
+      "cruiseKmh": 800,
+      "rangeKm": 1050,
+      "ceilingM": 11450,
+      "climbMs": 20,
+      "thrustToWeight": 0.28
+    },
+    "powerplant": {
+      "name": "容克 Jumo 004B 涡喷",
+      "count": 2,
+      "thrustKn": 8.8
+    },
+    "armament": {
+      "guns": "4 × 30mm MK 108 机炮",
+      "gunCaliberMm": 30,
+      "hardpoints": 2,
+      "payloadKg": 500
+    },
+    "weight": {
+      "emptyKg": 3795,
+      "maxTakeoffKg": 7130
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 12.6,
+      "lengthM": 10.6,
+      "heightM": 3.5
+    },
+    "features": [
+      "首款投入实战的喷气式战斗机",
+      "速度比活塞战斗机快约 150 km/h",
+      "发动机寿命短、起降阶段脆弱"
+    ],
+    "image": {
+      "path": "images/planes/me-262-1942.webp",
+      "caption": "梅塞施密特 Me 262 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Messerschmitt_Me_262",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Messerschmitt Me 262",
+        "url": "https://en.wikipedia.org/wiki/Messerschmitt_Me_262"
+      }
+    ],
+    "description": "喷气时代的开端。产能不足与燃料短缺使其未能改变战局，却指明了此后七十年的方向。"
+  },
+  {
+    "id": "il-2-1941",
+    "name": "伊尔-2「强击机」",
+    "nativeName": "Ilyushin Il-2",
+    "country": "URS",
+    "year": 1941,
+    "role": "attack",
+    "status": "retired",
+    "tier": "A",
+    "built": 36000,
+    "performance": {
+      "maxSpeedKmh": 414,
+      "cruiseKmh": 350,
+      "rangeKm": 720,
+      "ceilingM": 5500,
+      "climbMs": 4.5,
+      "thrustToWeight": 0.16
+    },
+    "powerplant": {
+      "name": "米库林 AM-38F",
+      "count": 1,
+      "powerHp": 1720
+    },
+    "armament": {
+      "guns": "2 × 23mm 机炮 + 2 × 7.62mm 机枪",
+      "gunCaliberMm": 23,
+      "hardpoints": 4,
+      "payloadKg": 600,
+      "missiles": "RS-82 火箭弹"
+    },
+    "weight": {
+      "emptyKg": 4360,
+      "maxTakeoffKg": 6380
+    },
+    "crew": {
+      "count": 2
+    },
+    "dimensions": {
+      "spanM": 14.6,
+      "lengthM": 11.6,
+      "heightM": 4.2
+    },
+    "features": [
+      "史上产量最大的军用飞机（约 3.6 万架）",
+      "装甲浴盆包裹发动机与驾驶舱",
+      "被德军称为「黑色死神」"
+    ],
+    "image": {
+      "path": "images/planes/il-2-1941.webp",
+      "caption": "伊尔-2「强击机」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Ilyushin_Il-2",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Ilyushin Il-2",
+        "url": "https://en.wikipedia.org/wiki/Ilyushin_Il-2"
+      }
+    ],
+    "description": "苏军反坦克作战的核心力量，低空强击与装甲防护的结合体。"
+  },
+  {
+    "id": "ju-87b-1937",
+    "name": "容克 Ju 87「斯图卡」",
+    "nativeName": "Junkers Ju 87B Stuka",
+    "country": "DEU",
+    "year": 1937,
+    "role": "attack",
+    "status": "retired",
+    "tier": "A",
+    "built": 6500,
+    "performance": {
+      "maxSpeedKmh": 383,
+      "cruiseKmh": 320,
+      "rangeKm": 790,
+      "ceilingM": 8200,
+      "climbMs": 4.5,
+      "thrustToWeight": 0.13
+    },
+    "powerplant": {
+      "name": "容克 Jumo 211D",
+      "count": 1,
+      "powerHp": 1200
+    },
+    "armament": {
+      "guns": "3 × 7.92mm 机枪",
+      "gunCaliberMm": 7.92,
+      "hardpoints": 1,
+      "payloadKg": 500
+    },
+    "weight": {
+      "emptyKg": 3200,
+      "maxTakeoffKg": 5000
+    },
+    "crew": {
+      "count": 2
+    },
+    "dimensions": {
+      "spanM": 13.8,
+      "lengthM": 11.1,
+      "heightM": 4.2
+    },
+    "features": [
+      "倒海鸥翼便于 90° 俯冲后改出",
+      "耶利哥号角发出俯冲啸叫",
+      "闪击战中的空中炮兵"
+    ],
+    "image": {
+      "path": "images/planes/ju-87b-1937.webp",
+      "caption": "容克 Ju 87「斯图卡」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Junkers_Ju_87",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Junkers Ju 87",
+        "url": "https://en.wikipedia.org/wiki/Junkers_Ju_87"
+      }
+    ],
+    "description": "俯冲轰炸的教科书机型，在没有制空权时损失惨重。"
+  },
+  {
+    "id": "b-17g-1939",
+    "name": "波音 B-17G「空中堡垒」",
+    "nativeName": "Boeing B-17G Flying Fortress",
+    "country": "USA",
+    "year": 1939,
+    "role": "bomber",
+    "status": "retired",
+    "tier": "A",
+    "built": 12731,
+    "performance": {
+      "maxSpeedKmh": 462,
+      "cruiseKmh": 293,
+      "rangeKm": 3219,
+      "ceilingM": 10850,
+      "climbMs": 4.6,
+      "thrustToWeight": 0.12
+    },
+    "powerplant": {
+      "name": "莱特 R-1820-97 星型发动机",
+      "count": 4,
+      "powerHp": 1200
+    },
+    "armament": {
+      "guns": "13 × 12.7mm 机枪",
+      "gunCaliberMm": 12.7,
+      "payloadKg": 2300
+    },
+    "weight": {
+      "emptyKg": 16391,
+      "maxTakeoffKg": 29710
+    },
+    "crew": {
+      "count": 10
+    },
+    "dimensions": {
+      "spanM": 31.6,
+      "lengthM": 22.7,
+      "heightM": 5.8
+    },
+    "features": [
+      "13 挺机枪构成密集自卫火力网",
+      "高空编队轰炸的典型代表",
+      "能承受极重战伤返航"
+    ],
+    "image": {
+      "path": "images/planes/b-17g-1939.webp",
+      "caption": "波音 B-17G「空中堡垒」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Boeing_B-17_Flying_Fortress",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Boeing B-17 Flying Fortress",
+        "url": "https://en.wikipedia.org/wiki/Boeing_B-17_Flying_Fortress"
+      }
+    ],
+    "description": "白天精确轰炸的主力，与 P-51 护航配合后才能真正深入德国腹地。"
+  },
+  {
+    "id": "b-29-1944",
+    "name": "波音 B-29「超级堡垒」",
+    "nativeName": "Boeing B-29 Superfortress",
+    "country": "USA",
+    "year": 1944,
+    "role": "bomber",
+    "status": "retired",
+    "tier": "A",
+    "built": 3970,
+    "performance": {
+      "maxSpeedKmh": 574,
+      "cruiseKmh": 350,
+      "rangeKm": 5230,
+      "ceilingM": 9700,
+      "climbMs": 4.6,
+      "thrustToWeight": 0.15
+    },
+    "powerplant": {
+      "name": "莱特 R-3350 星型发动机",
+      "count": 4,
+      "powerHp": 2200
+    },
+    "armament": {
+      "guns": "10 × 12.7mm + 1 × 20mm（遥控炮塔）",
+      "gunCaliberMm": 20,
+      "payloadKg": 9000
+    },
+    "weight": {
+      "emptyKg": 33800,
+      "maxTakeoffKg": 60560
+    },
+    "crew": {
+      "count": 11
+    },
+    "dimensions": {
+      "spanM": 43.1,
+      "lengthM": 30.2,
+      "heightM": 8.5
+    },
+    "features": [
+      "增压座舱＋遥控炮塔",
+      "投下两颗原子弹的机型",
+      "载弹与航程远超 B-17"
+    ],
+    "image": {
+      "path": "images/planes/b-29-1944.webp",
+      "caption": "波音 B-29「超级堡垒」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Boeing B-29 Superfortress",
+        "url": "https://en.wikipedia.org/wiki/Boeing_B-29_Superfortress"
+      }
+    ],
+    "description": "为跨太平洋轰炸日本而生的战略轰炸机，也是冷战初期核威慑的载体。"
+  },
+  {
+    "id": "lancaster-1941",
+    "name": "阿芙罗「兰开斯特」",
+    "nativeName": "Avro Lancaster",
+    "country": "GBR",
+    "year": 1941,
+    "role": "bomber",
+    "status": "retired",
+    "tier": "A",
+    "built": 7377,
+    "performance": {
+      "maxSpeedKmh": 462,
+      "cruiseKmh": 322,
+      "rangeKm": 4073,
+      "ceilingM": 6500,
+      "climbMs": 4.0,
+      "thrustToWeight": 0.13
+    },
+    "powerplant": {
+      "name": "罗尔斯·罗伊斯「梅林」XX",
+      "count": 4,
+      "powerHp": 1280
+    },
+    "armament": {
+      "guns": "8 × 7.7mm 机枪",
+      "gunCaliberMm": 7.7,
+      "payloadKg": 6350
+    },
+    "weight": {
+      "emptyKg": 16700,
+      "maxTakeoffKg": 29000
+    },
+    "crew": {
+      "count": 7
+    },
+    "dimensions": {
+      "spanM": 31.1,
+      "lengthM": 21.1,
+      "heightM": 6.1
+    },
+    "features": [
+      "弹舱贯通机身，可挂 4 吨以上炸弹",
+      "「水坝克星」跳弹轰炸的主角",
+      "夜间轰炸英国皇家空军主力"
+    ],
+    "image": {
+      "path": "images/planes/lancaster-1941.webp",
+      "caption": "阿芙罗「兰开斯特」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Avro_Lancaster",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Avro Lancaster",
+        "url": "https://en.wikipedia.org/wiki/Avro_Lancaster"
+      }
+    ],
+    "description": "英国夜间战略轰炸的核心机型，载弹量在二战中首屈一指。"
+  },
+  {
+    "id": "mosquito-1940",
+    "name": "德哈维兰「蚊」式",
+    "nativeName": "de Havilland Mosquito",
+    "country": "GBR",
+    "year": 1940,
+    "role": "recon",
+    "status": "retired",
+    "tier": "A",
+    "built": 7781,
+    "performance": {
+      "maxSpeedKmh": 610,
+      "cruiseKmh": 480,
+      "rangeKm": 2400,
+      "ceilingM": 11000,
+      "climbMs": 14,
+      "thrustToWeight": 0.26
+    },
+    "powerplant": {
+      "name": "罗尔斯·罗伊斯「梅林」21",
+      "count": 2,
+      "powerHp": 1460
+    },
+    "armament": {
+      "guns": "4 × 20mm 机炮 + 4 × 7.7mm 机枪（战斗型）",
+      "gunCaliberMm": 20,
+      "hardpoints": 2,
+      "payloadKg": 900
+    },
+    "weight": {
+      "emptyKg": 6060,
+      "maxTakeoffKg": 10100
+    },
+    "crew": {
+      "count": 2
+    },
+    "dimensions": {
+      "spanM": 16.5,
+      "lengthM": 12.4,
+      "heightM": 5.2
+    },
+    "features": [
+      "全木质结构，节省战略金属",
+      "速度超过同期多数战斗机",
+      "可执行侦察、轰炸、夜战多任务"
+    ],
+    "image": {
+      "path": "images/planes/mosquito-1940.webp",
+      "caption": "德哈维兰「蚊」式 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/De_Havilland_Mosquito",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: de Havilland Mosquito",
+        "url": "https://en.wikipedia.org/wiki/De_Havilland_Mosquito"
+      }
+    ],
+    "description": "用木头造出的高速多面手，靠速度而非装甲在敌境穿行。"
+  },
+  {
+    "id": "mig-15-1949",
+    "name": "米格-15",
+    "nativeName": "Mikoyan-Gurevich MiG-15",
+    "country": "URS",
+    "year": 1949,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 13454,
+    "performance": {
+      "maxSpeedKmh": 1075,
+      "cruiseKmh": 850,
+      "rangeKm": 1200,
+      "ceilingM": 15500,
+      "climbMs": 45,
+      "thrustToWeight": 0.44
+    },
+    "powerplant": {
+      "name": "克里莫夫 VK-1 离心涡喷",
+      "count": 1,
+      "thrustKn": 26.5
+    },
+    "armament": {
+      "guns": "1 × 37mm + 2 × 23mm 机炮",
+      "gunCaliberMm": 37,
+      "hardpoints": 2,
+      "payloadKg": 200
+    },
+    "weight": {
+      "emptyKg": 3630,
+      "maxTakeoffKg": 6100
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 10.1,
+      "lengthM": 10.1,
+      "heightM": 3.7
+    },
+    "features": [
+      "后掠翼设计，跨音速性能优异",
+      "大口径机炮专为轰炸机设计",
+      "朝鲜战争中与 F-86 旗鼓相当"
+    ],
+    "image": {
+      "path": "images/planes/mig-15-1949.webp",
+      "caption": "米格-15 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Mikoyan-Gurevich MiG-15",
+        "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-15"
+      }
+    ],
+    "description": "第一代喷气战斗机中的经典，在朝鲜上空划出「米格走廊」。"
+  },
+  {
+    "id": "f-86-1949",
+    "name": "北美 F-86「佩刀」",
+    "nativeName": "North American F-86 Sabre",
+    "country": "USA",
+    "year": 1949,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 9860,
+    "performance": {
+      "maxSpeedKmh": 1091,
+      "cruiseKmh": 850,
+      "rangeKm": 2454,
+      "ceilingM": 15100,
+      "climbMs": 45,
+      "thrustToWeight": 0.42
+    },
+    "powerplant": {
+      "name": "通用电气 J47-GE-27 涡喷",
+      "count": 1,
+      "thrustKn": 26.3
+    },
+    "armament": {
+      "guns": "6 × 12.7mm 机枪",
+      "gunCaliberMm": 12.7,
+      "hardpoints": 2,
+      "payloadKg": 900
+    },
+    "weight": {
+      "emptyKg": 5045,
+      "maxTakeoffKg": 8230
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 11.9,
+      "lengthM": 11.4,
+      "heightM": 4.5
+    },
+    "features": [
+      "前缘缝翼改善低速操控",
+      "雷达测距瞄准具提升射击精度",
+      "朝鲜战争中与米格-15互有胜负"
+    ],
+    "image": {
+      "path": "images/planes/f-86-1949.webp",
+      "caption": "北美 F-86「佩刀」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: North American F-86 Sabre",
+        "url": "https://en.wikipedia.org/wiki/North_American_F-86_Sabre"
+      }
+    ],
+    "description": "西方阵营产量最大的第一代喷气战斗机，以飞行品质与火力密度见长。"
+  },
+  {
+    "id": "mig-21-1959",
+    "name": "米格-21「鱼窝」",
+    "nativeName": "Mikoyan-Gurevich MiG-21",
+    "country": "URS",
+    "year": 1959,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 11496,
+    "performance": {
+      "maxSpeedKmh": 2175,
+      "cruiseKmh": 1000,
+      "rangeKm": 1210,
+      "ceilingM": 17500,
+      "climbMs": 225,
+      "thrustToWeight": 0.76
+    },
+    "powerplant": {
+      "name": "图曼斯基 R-25-300 涡喷",
+      "count": 1,
+      "thrustKn": 69.6
+    },
+    "armament": {
+      "guns": "1 × 23mm 机炮",
+      "gunCaliberMm": 23,
+      "hardpoints": 4,
+      "payloadKg": 1000,
+      "missiles": "R-3 / R-60 空空导弹"
+    },
+    "weight": {
+      "emptyKg": 5350,
+      "maxTakeoffKg": 8726
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 7.15,
+      "lengthM": 14.5,
+      "heightM": 4.1
+    },
+    "features": [
+      "三角翼轻型截击机，爬升极快",
+      "结构简单皮实，维护成本低",
+      "冷战期间出口到 60 多个国家"
+    ],
+    "image": {
+      "path": "images/planes/mig-21-1959.webp",
+      "caption": "米格-21「鱼窝」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Mikoyan-Gurevich MiG-21",
+        "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-21"
+      }
+    ],
+    "description": "产量最大的超音速战斗机，把「轻、快、便宜」做到极致。"
+  },
+  {
+    "id": "f-4e-1967",
+    "name": "麦道 F-4E「鬼怪」Ⅱ",
+    "nativeName": "McDonnell Douglas F-4E Phantom II",
+    "country": "USA",
+    "year": 1967,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 5195,
+    "performance": {
+      "maxSpeedKmh": 2370,
+      "cruiseKmh": 940,
+      "rangeKm": 2600,
+      "ceilingM": 18300,
+      "climbMs": 210,
+      "thrustToWeight": 0.72
+    },
+    "powerplant": {
+      "name": "通用电气 J79-GE-17 涡喷",
+      "count": 2,
+      "thrustKn": 79
+    },
+    "armament": {
+      "guns": "1 × 20mm 机炮",
+      "gunCaliberMm": 20,
+      "hardpoints": 9,
+      "payloadKg": 7250,
+      "missiles": "AIM-7 / AIM-9"
+    },
+    "weight": {
+      "emptyKg": 13757,
+      "maxTakeoffKg": 28030
+    },
+    "crew": {
+      "count": 2
+    },
+    "dimensions": {
+      "spanM": 11.7,
+      "lengthM": 19.2,
+      "heightM": 5.0
+    },
+    "features": [
+      "双座双发，雷达与武器系统强大",
+      "空战与对地攻击兼顾",
+      "越战中美军主力，也装备多国"
+    ],
+    "image": {
+      "path": "images/planes/f-4e-1967.webp",
+      "caption": "麦道 F-4E「鬼怪」Ⅱ · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: McDonnell Douglas F-4 Phantom II",
+        "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-4_Phantom_II"
+      }
+    ],
+    "description": "第二代战斗机的巅峰，靠雷达和导弹重新定义超视距空战。"
+  },
+  {
+    "id": "mig-25-1964",
+    "name": "米格-25「狐蝠」",
+    "nativeName": "Mikoyan-Gurevich MiG-25",
+    "country": "URS",
+    "year": 1964,
+    "role": "interceptor",
+    "status": "retired",
+    "tier": "A",
+    "built": 1186,
+    "performance": {
+      "maxSpeedKmh": 3000,
+      "cruiseKmh": 2500,
+      "rangeKm": 1730,
+      "ceilingM": 20700,
+      "climbMs": 208,
+      "thrustToWeight": 0.63
+    },
+    "powerplant": {
+      "name": "图曼斯基 R-15B-300 涡喷",
+      "count": 2,
+      "thrustKn": 73.5
+    },
+    "armament": {
+      "guns": "",
+      "gunCaliberMm": 0,
+      "hardpoints": 4,
+      "payloadKg": 1900,
+      "missiles": "R-40 远程空空导弹"
+    },
+    "weight": {
+      "emptyKg": 20000,
+      "maxTakeoffKg": 36720
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 13.95,
+      "lengthM": 23.8,
+      "heightM": 6.1
+    },
+    "features": [
+      "为拦截高空高速轰炸机而生",
+      "不锈钢结构耐受气动加热",
+      "曾创下多项爬升与速度纪录"
+    ],
+    "image": {
+      "path": "images/planes/mig-25-1964.webp",
+      "caption": "米格-25「狐蝠」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Mikoyan-Gurevich MiG-25",
+        "url": "https://en.wikipedia.org/wiki/Mikoyan-Gurevich_MiG-25"
+      }
+    ],
+    "description": "为对付 SR-71 而生的重型截击机，用推力和速度强行弥补技术差距。"
+  },
+  {
+    "id": "sr-71-1966",
+    "name": "洛克希德 SR-71「黑鸟」",
+    "nativeName": "Lockheed SR-71 Blackbird",
+    "country": "USA",
+    "year": 1966,
+    "role": "recon",
+    "status": "retired",
+    "tier": "A",
+    "built": 32,
+    "performance": {
+      "maxSpeedKmh": 3530,
+      "cruiseKmh": 3200,
+      "rangeKm": 5400,
+      "ceilingM": 25900,
+      "climbMs": 60,
+      "thrustToWeight": 0.4
+    },
+    "powerplant": {
+      "name": "普惠 J58 变循环涡喷",
+      "count": 2,
+      "thrustKn": 151
+    },
+    "armament": {},
+    "weight": {
+      "emptyKg": 30600,
+      "maxTakeoffKg": 78000
+    },
+    "crew": {
+      "count": 2,
+      "roles": [
+        "飞行员",
+        "侦察系统官"
+      ]
+    },
+    "dimensions": {
+      "spanM": 16.9,
+      "lengthM": 32.7,
+      "heightM": 5.6
+    },
+    "features": [
+      "钛合金结构，3 马赫持续巡航",
+      "从未被击落",
+      "燃油兼作液压与冷却介质"
+    ],
+    "image": {
+      "path": "images/planes/sr-71-1966.webp",
+      "caption": "洛克希德 SR-71「黑鸟」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Lockheed SR-71 Blackbird",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_SR-71_Blackbird"
+      }
+    ],
+    "description": "靠速度和高度生存的战略侦察机，服役 30 余年仍是航空工程的传奇。"
+  },
+  {
+    "id": "b-52h-1954",
+    "name": "波音 B-52H「同温层堡垒」",
+    "nativeName": "Boeing B-52H Stratofortress",
+    "country": "USA",
+    "year": 1954,
+    "role": "bomber",
+    "status": "service",
+    "tier": "A",
+    "built": 744,
+    "performance": {
+      "maxSpeedKmh": 1047,
+      "cruiseKmh": 850,
+      "rangeKm": 14160,
+      "ceilingM": 15200,
+      "climbMs": 31,
+      "thrustToWeight": 0.31
+    },
+    "powerplant": {
+      "name": "普惠 TF33 涡扇",
+      "count": 8,
+      "thrustKn": 75.6
+    },
+    "armament": {
+      "guns": "1 × 20mm（后期拆除）",
+      "gunCaliberMm": 20,
+      "hardpoints": 12,
+      "payloadKg": 31500,
+      "missiles": "AGM-86 巡航导弹"
+    },
+    "weight": {
+      "emptyKg": 83250,
+      "maxTakeoffKg": 220000
+    },
+    "crew": {
+      "count": 5
+    },
+    "dimensions": {
+      "spanM": 56.4,
+      "lengthM": 48.5,
+      "heightM": 12.4
+    },
+    "features": [
+      "八发远程战略轰炸机",
+      "计划服役至 2050 年代",
+      "可挂载巡航导弹在防区外发射"
+    ],
+    "image": {
+      "path": "images/planes/b-52h-1954.webp",
+      "caption": "波音 B-52H「同温层堡垒」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Boeing B-52 Stratofortress",
+        "url": "https://en.wikipedia.org/wiki/Boeing_B-52_Stratofortress"
+      }
+    ],
+    "description": "1950 年代设计的轰炸机，靠不断换装武器与航电，跨过整个冷战仍在服役。"
+  },
+  {
+    "id": "tu-95-1956",
+    "name": "图波列夫 Tu-95「熊」",
+    "nativeName": "Tupolev Tu-95",
+    "country": "URS",
+    "year": 1956,
+    "role": "bomber",
+    "status": "service",
+    "tier": "A",
+    "built": 500,
+    "performance": {
+      "maxSpeedKmh": 925,
+      "cruiseKmh": 850,
+      "rangeKm": 15000,
+      "ceilingM": 12000,
+      "climbMs": 10,
+      "thrustToWeight": 0.22
+    },
+    "powerplant": {
+      "name": "库兹涅佐夫 NK-12 对转涡桨",
+      "count": 4,
+      "powerHp": 15000
+    },
+    "armament": {
+      "guns": "2 × 23mm 机炮",
+      "gunCaliberMm": 23,
+      "hardpoints": 6,
+      "payloadKg": 20000,
+      "missiles": "Kh-55 巡航导弹"
+    },
+    "weight": {
+      "emptyKg": 90000,
+      "maxTakeoffKg": 188000
+    },
+    "crew": {
+      "count": 7
+    },
+    "dimensions": {
+      "spanM": 50.0,
+      "lengthM": 46.2,
+      "heightM": 12.1
+    },
+    "features": [
+      "唯一服役的螺旋桨战略轰炸机",
+      "对转螺旋桨噪声极大，易被声呐发现",
+      "冷战期间频繁远程巡逻"
+    ],
+    "image": {
+      "path": "images/planes/tu-95-1956.webp",
+      "caption": "图波列夫 Tu-95「熊」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Tupolev_Tu-95",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Tupolev Tu-95",
+        "url": "https://en.wikipedia.org/wiki/Tupolev_Tu-95"
+      }
+    ],
+    "description": "涡桨动力的洲际轰炸机，航程与载荷惊人，至今仍是俄罗斯空基核力量的一部分。"
+  },
+  {
+    "id": "c-130-1956",
+    "name": "洛克希德 C-130「大力神」",
+    "nativeName": "Lockheed C-130 Hercules",
+    "country": "USA",
+    "year": 1956,
+    "role": "transport",
+    "status": "service",
+    "tier": "A",
+    "built": 2500,
+    "performance": {
+      "maxSpeedKmh": 592,
+      "cruiseKmh": 540,
+      "rangeKm": 3800,
+      "ceilingM": 10000,
+      "climbMs": 9,
+      "thrustToWeight": 0.16
+    },
+    "powerplant": {
+      "name": "艾里逊 T56 涡桨",
+      "count": 4,
+      "powerHp": 3400
+    },
+    "armament": {
+      "guns": "无固定武器（AC-130 改型另装 105mm 榴弹炮）",
+      "gunCaliberMm": 0,
+      "payloadKg": 19090
+    },
+    "weight": {
+      "emptyKg": 34400,
+      "maxTakeoffKg": 70300
+    },
+    "crew": {
+      "count": 5
+    },
+    "dimensions": {
+      "spanM": 40.4,
+      "lengthM": 29.8,
+      "heightM": 11.6
+    },
+    "features": [
+      "可在土跑道短距起降",
+      "服役超过 60 年、改型上百种",
+      "AC-130 炮艇机的平台"
+    ],
+    "image": {
+      "path": "images/planes/c-130-1956.webp",
+      "caption": "洛克希德 C-130「大力神」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Lockheed C-130 Hercules",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules"
+      }
+    ],
+    "description": "战术空运的通用平台，从救灾到特种作战都能看到它的身影。"
+  },
+  {
+    "id": "f-14a-1972",
+    "name": "格鲁曼 F-14A「雄猫」",
+    "nativeName": "Grumman F-14A Tomcat",
+    "country": "USA",
+    "year": 1972,
+    "role": "fighter",
+    "status": "retired",
+    "tier": "A",
+    "built": 712,
+    "performance": {
+      "maxSpeedKmh": 2485,
+      "cruiseKmh": 930,
+      "rangeKm": 2960,
+      "ceilingM": 15200,
+      "climbMs": 229,
+      "thrustToWeight": 0.58
+    },
+    "powerplant": {
+      "name": "普惠 TF30 涡扇",
+      "count": 2,
+      "thrustKn": 93
+    },
+    "armament": {
+      "guns": "1 × 20mm 机炮",
+      "gunCaliberMm": 20,
+      "hardpoints": 10,
+      "payloadKg": 6580,
+      "missiles": "AIM-54「不死鸟」远程导弹"
+    },
+    "weight": {
+      "emptyKg": 19838,
+      "maxTakeoffKg": 33720
+    },
+    "crew": {
+      "count": 2
+    },
+    "dimensions": {
+      "spanM": 19.5,
+      "lengthM": 19.1,
+      "heightM": 4.9
+    },
+    "features": [
+      "可变后掠翼兼顾高速与格斗",
+      "AWG-9 雷达＋不死鸟导弹可同时攻击 6 个目标",
+      "航母舰队远程防空核心"
+    ],
+    "image": {
+      "path": "images/planes/f-14a-1972.webp",
+      "caption": "格鲁曼 F-14A「雄猫」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Grumman F-14 Tomcat",
+        "url": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat"
+      }
+    ],
+    "description": "为舰队防空而生的重型舰载战斗机，可变后掠翼与远程导弹 combination 极具辨识度。"
+  },
+  {
+    "id": "f-15c-1974",
+    "name": "麦道 F-15C「鹰」",
+    "nativeName": "McDonnell Douglas F-15C Eagle",
+    "country": "USA",
+    "year": 1974,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 1198,
+    "performance": {
+      "maxSpeedKmh": 2655,
+      "cruiseKmh": 917,
+      "rangeKm": 5550,
+      "ceilingM": 19800,
+      "climbMs": 254,
+      "thrustToWeight": 0.85
+    },
+    "powerplant": {
+      "name": "普惠 F100-PW-220 涡扇",
+      "count": 2,
+      "thrustKn": 106
+    },
+    "armament": {
+      "guns": "1 × 20mm 机炮",
+      "gunCaliberMm": 20,
+      "hardpoints": 11,
+      "payloadKg": 7300,
+      "missiles": "AIM-120 / AIM-9"
+    },
+    "weight": {
+      "emptyKg": 14300,
+      "maxTakeoffKg": 30845
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 13.05,
+      "lengthM": 19.4,
+      "heightM": 5.6
+    },
+    "features": [
+      "推重比超过 1，可垂直爬升",
+      "空战战绩优异，几乎未被击落",
+      "大型雷达与超视距能力"
+    ],
+    "image": {
+      "path": "images/planes/f-15c-1974.webp",
+      "caption": "麦道 F-15C「鹰」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: McDonnell Douglas F-15 Eagle",
+        "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle"
+      }
+    ],
+    "description": "为夺回制空权而设计的重型战斗机，把速度、雷达与推重比同时拉到极限。"
+  },
+  {
+    "id": "f-16a-1976",
+    "name": "通用动力 F-16A「战隼」",
+    "nativeName": "General Dynamics F-16A Fighting Falcon",
+    "country": "USA",
+    "year": 1976,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 4600,
+    "performance": {
+      "maxSpeedKmh": 2173,
+      "cruiseKmh": 900,
+      "rangeKm": 4230,
+      "ceilingM": 15240,
+      "climbMs": 254,
+      "thrustToWeight": 0.86
+    },
+    "powerplant": {
+      "name": "普惠 F100-PW-200 涡扇",
+      "count": 1,
+      "thrustKn": 76
+    },
+    "armament": {
+      "guns": "1 × 20mm 机炮",
+      "gunCaliberMm": 20,
+      "hardpoints": 9,
+      "payloadKg": 7700,
+      "missiles": "AIM-120 / AIM-9"
+    },
+    "weight": {
+      "emptyKg": 8570,
+      "maxTakeoffKg": 16875
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 9.96,
+      "lengthM": 15.0,
+      "heightM": 4.9
+    },
+    "features": [
+      "电传操纵＋放宽静稳定度",
+      "侧杆与倾斜座椅，机动性突出",
+      "产量最大的西方战斗机之一"
+    ],
+    "image": {
+      "path": "images/planes/f-16a-1976.webp",
+      "caption": "通用动力 F-16A「战隼」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: General Dynamics F-16 Fighting Falcon",
+        "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+      }
+    ],
+    "description": "轻型战斗机计划的产物，用 Fly-by-wire 把「便宜」和「好玩」变成了战斗力。"
+  },
+  {
+    "id": "fa-18c-1980",
+    "name": "麦道 F/A-18C「大黄蜂」",
+    "nativeName": "McDonnell Douglas F/A-18C Hornet",
+    "country": "USA",
+    "year": 1980,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 1480,
+    "performance": {
+      "maxSpeedKmh": 1915,
+      "cruiseKmh": 900,
+      "rangeKm": 3330,
+      "ceilingM": 15240,
+      "climbMs": 250,
+      "thrustToWeight": 0.72
+    },
+    "powerplant": {
+      "name": "通用电气 F404 涡扇",
+      "count": 2,
+      "thrustKn": 79
+    },
+    "armament": {
+      "guns": "1 × 20mm 机炮",
+      "gunCaliberMm": 20,
+      "hardpoints": 9,
+      "payloadKg": 6215,
+      "missiles": "AIM-120 / AIM-9 / AGM-84"
+    },
+    "weight": {
+      "emptyKg": 11200,
+      "maxTakeoffKg": 23400
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 12.3,
+      "lengthM": 17.1,
+      "heightM": 4.7
+    },
+    "features": [
+      "空战与对地攻击统一平台",
+      "大迎角机动性能好",
+      "蓝天使表演队座机"
+    ],
+    "image": {
+      "path": "images/planes/fa-18c-1980.webp",
+      "caption": "麦道 F/A-18C「大黄蜂」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: McDonnell Douglas F/A-18 Hornet",
+        "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet"
+      }
+    ],
+    "description": "航母舰载机的多面手，可靠性与出勤率是它最大的武器。"
+  },
+  {
+    "id": "mig-29-1980",
+    "name": "米格-29「支点」",
+    "nativeName": "Mikoyan MiG-29",
+    "country": "URS",
+    "year": 1980,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 1600,
+    "performance": {
+      "maxSpeedKmh": 2400,
+      "cruiseKmh": 850,
+      "rangeKm": 1430,
+      "ceilingM": 18000,
+      "climbMs": 330,
+      "thrustToWeight": 1.09
+    },
+    "powerplant": {
+      "name": "克里莫夫 RD-33 涡扇",
+      "count": 2,
+      "thrustKn": 81.4
+    },
+    "armament": {
+      "guns": "1 × 30mm 机炮",
+      "gunCaliberMm": 30,
+      "hardpoints": 7,
+      "payloadKg": 4000,
+      "missiles": "R-73 / R-27"
+    },
+    "weight": {
+      "emptyKg": 11000,
+      "maxTakeoffKg": 15000
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 11.4,
+      "lengthM": 17.3,
+      "heightM": 4.7
+    },
+    "features": [
+      "推重比超过 1，格斗性能强悍",
+      "可执行「尾冲」等超机动动作",
+      "前线防空战斗机，出口多国"
+    ],
+    "image": {
+      "path": "images/planes/mig-29-1980.webp",
+      "caption": "米格-29「支点」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Mikoyan MiG-29",
+        "url": "https://en.wikipedia.org/wiki/Mikoyan_MiG-29"
+      }
+    ],
+    "description": "苏联为对抗 F-16 而研制的轻型前线战斗机，近距离格斗是它的主场。"
+  },
+  {
+    "id": "su-27-1981",
+    "name": "苏霍伊 Su-27「侧卫」",
+    "nativeName": "Sukhoi Su-27",
+    "country": "URS",
+    "year": 1981,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 809,
+    "performance": {
+      "maxSpeedKmh": 2500,
+      "cruiseKmh": 950,
+      "rangeKm": 3530,
+      "ceilingM": 18500,
+      "climbMs": 300,
+      "thrustToWeight": 1.07
+    },
+    "powerplant": {
+      "name": "土星 AL-31F 涡扇",
+      "count": 2,
+      "thrustKn": 122.6
+    },
+    "armament": {
+      "guns": "1 × 30mm 机炮",
+      "gunCaliberMm": 30,
+      "hardpoints": 10,
+      "payloadKg": 8000,
+      "missiles": "R-73 / R-27 / R-77"
+    },
+    "weight": {
+      "emptyKg": 16380,
+      "maxTakeoffKg": 23300
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 14.7,
+      "lengthM": 21.9,
+      "heightM": 5.9
+    },
+    "features": [
+      "翼身融合＋大油箱，航程远",
+      "「眼镜蛇机动」的招牌机型",
+      "衍生出苏-30、苏-35 等家族"
+    ],
+    "image": {
+      "path": "images/planes/su-27-1981.webp",
+      "caption": "苏霍伊 Su-27「侧卫」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-27",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Sukhoi Su-27",
+        "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-27"
+      }
+    ],
+    "description": "苏联重型制空战斗机，以超大航程和惊人的大迎角机动震惊西方。"
+  },
+  {
+    "id": "mirage-2000-1984",
+    "name": "达索「幻影」2000",
+    "nativeName": "Dassault Mirage 2000",
+    "country": "FRA",
+    "year": 1984,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 601,
+    "performance": {
+      "maxSpeedKmh": 2338,
+      "cruiseKmh": 900,
+      "rangeKm": 1550,
+      "ceilingM": 17060,
+      "climbMs": 285,
+      "thrustToWeight": 0.72
+    },
+    "powerplant": {
+      "name": "斯奈克玛 M53 涡扇",
+      "count": 1,
+      "thrustKn": 95
+    },
+    "armament": {
+      "guns": "2 × 30mm 机炮",
+      "gunCaliberMm": 30,
+      "hardpoints": 9,
+      "payloadKg": 6300,
+      "missiles": "MICA / 魔术"
+    },
+    "weight": {
+      "emptyKg": 7500,
+      "maxTakeoffKg": 17000
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 9.13,
+      "lengthM": 14.4,
+      "heightM": 5.2
+    },
+    "features": [
+      "无尾三角翼布局",
+      "电传操纵，瞬时盘旋能力强",
+      "单发单座，出口多国"
+    ],
+    "image": {
+      "path": "images/planes/mirage-2000-1984.webp",
+      "caption": "达索「幻影」2000 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Dassault Mirage 2000",
+        "url": "https://en.wikipedia.org/wiki/Dassault_Mirage_2000"
+      }
+    ],
+    "description": "法国三角翼传统的延续，用单发轻量机体实现高性能制空。"
+  },
+  {
+    "id": "harrier-1969",
+    "name": "霍克「鹞」式",
+    "nativeName": "Hawker Siddeley Harrier",
+    "country": "GBR",
+    "year": 1969,
+    "role": "attack",
+    "status": "retired",
+    "tier": "A",
+    "built": 824,
+    "performance": {
+      "maxSpeedKmh": 1065,
+      "cruiseKmh": 850,
+      "rangeKm": 1850,
+      "ceilingM": 15200,
+      "climbMs": 75,
+      "thrustToWeight": 0.79
+    },
+    "powerplant": {
+      "name": "罗尔斯·罗伊斯「飞马」104 涡扇",
+      "count": 1,
+      "thrustKn": 95.6
+    },
+    "armament": {
+      "guns": "2 × 30mm 机炮",
+      "gunCaliberMm": 30,
+      "hardpoints": 4,
+      "payloadKg": 3600,
+      "missiles": "AIM-9 / 火箭弹"
+    },
+    "weight": {
+      "emptyKg": 5530,
+      "maxTakeoffKg": 11430
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 7.7,
+      "lengthM": 14.1,
+      "heightM": 3.6
+    },
+    "features": [
+      "垂直/短距起降（V/STOL）",
+      "四喷口可转向，悬停与倒退飞行",
+      "马岛战争中证明其价值"
+    ],
+    "image": {
+      "path": "images/planes/harrier-1969.webp",
+      "caption": "霍克「鹞」式 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Harrier_jump_jet",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Harrier jump jet",
+        "url": "https://en.wikipedia.org/wiki/Harrier_jump_jet"
+      }
+    ],
+    "description": "唯一大规模服役的垂直起降攻击机，把机场从跑道里解放出来。"
+  },
+  {
+    "id": "a-10a-1977",
+    "name": "费尔柴尔德 A-10「雷电Ⅱ」",
+    "nativeName": "Fairchild Republic A-10 Thunderbolt II",
+    "country": "USA",
+    "year": 1977,
+    "role": "attack",
+    "status": "service",
+    "tier": "A",
+    "built": 716,
+    "performance": {
+      "maxSpeedKmh": 833,
+      "cruiseKmh": 560,
+      "rangeKm": 4150,
+      "ceilingM": 13700,
+      "climbMs": 30,
+      "thrustToWeight": 0.36
+    },
+    "powerplant": {
+      "name": "通用电气 TF34 涡扇",
+      "count": 2,
+      "thrustKn": 40.3
+    },
+    "armament": {
+      "guns": "1 × 30mm GAU-8「复仇者」加特林",
+      "gunCaliberMm": 30,
+      "hardpoints": 11,
+      "payloadKg": 7260,
+      "missiles": "AGM-65「小牛」"
+    },
+    "weight": {
+      "emptyKg": 11321,
+      "maxTakeoffKg": 23000
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 17.5,
+      "lengthM": 16.3,
+      "heightM": 4.5
+    },
+    "features": [
+      "围绕 GAU-8 机炮设计的机体",
+      "钛合金浴盆保护座舱",
+      "可承受大量战伤返航"
+    ],
+    "image": {
+      "path": "images/planes/a-10a-1977.webp",
+      "caption": "费尔柴尔德 A-10「雷电Ⅱ」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Fairchild Republic A-10 Thunderbolt II",
+        "url": "https://en.wikipedia.org/wiki/Fairchild_Republic_A-10_Thunderbolt_II"
+      }
+    ],
+    "description": "为反坦克而生，机炮后坐力几乎与一台发动机推力相当，被称为「疣猪」。"
+  },
+  {
+    "id": "f-117a-1981",
+    "name": "洛克希德 F-117A「夜鹰」",
+    "nativeName": "Lockheed F-117A Nighthawk",
+    "country": "USA",
+    "year": 1981,
+    "role": "stealth",
+    "status": "retired",
+    "tier": "A",
+    "built": 64,
+    "performance": {
+      "maxSpeedKmh": 993,
+      "cruiseKmh": 850,
+      "rangeKm": 1720,
+      "ceilingM": 13700,
+      "climbMs": 20,
+      "thrustToWeight": 0.33
+    },
+    "powerplant": {
+      "name": "通用电气 F404 涡扇（无加力）",
+      "count": 2,
+      "thrustKn": 48
+    },
+    "armament": {
+      "gunCaliberMm": 0,
+      "hardpoints": 2,
+      "payloadKg": 2300,
+      "missiles": "GBU-27 激光制导炸弹"
+    },
+    "weight": {
+      "emptyKg": 13380,
+      "maxTakeoffKg": 23800
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 13.2,
+      "lengthM": 20.1,
+      "heightM": 3.8
+    },
+    "features": [
+      "首款实战隐身攻击机",
+      "多面体外形偏折雷达波",
+      "1991 年海湾战争精确打击先锋"
+    ],
+    "image": {
+      "path": "images/planes/f-117a-1981.webp",
+      "caption": "洛克希德 F-117A「夜鹰」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Lockheed F-117 Nighthawk",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_F-117_Nighthawk"
+      }
+    ],
+    "description": "隐身技术的第一次实战检验，用外形设计把雷达反射面积压到极低。"
+  },
+  {
+    "id": "b-2a-1989",
+    "name": "诺斯罗普 B-2「幽灵」",
+    "nativeName": "Northrop Grumman B-2 Spirit",
+    "country": "USA",
+    "year": 1989,
+    "role": "stealth",
+    "status": "service",
+    "tier": "A",
+    "built": 21,
+    "performance": {
+      "maxSpeedKmh": 1010,
+      "cruiseKmh": 900,
+      "rangeKm": 11100,
+      "ceilingM": 15200,
+      "climbMs": 15,
+      "thrustToWeight": 0.21
+    },
+    "powerplant": {
+      "name": "通用电气 F118 涡扇",
+      "count": 4,
+      "thrustKn": 77
+    },
+    "armament": {
+      "gunCaliberMm": 0,
+      "hardpoints": 2,
+      "payloadKg": 18144,
+      "missiles": "B61 / B83 核炸弹、JDAM"
+    },
+    "weight": {
+      "emptyKg": 71700,
+      "maxTakeoffKg": 170600
+    },
+    "crew": {
+      "count": 2
+    },
+    "dimensions": {
+      "spanM": 52.4,
+      "lengthM": 21.0,
+      "heightM": 5.2
+    },
+    "features": [
+      "飞翼布局，雷达反射面极小",
+      "单机造价约 21 亿美元",
+      "可携带 18 吨弹药跨洲际隐身突防"
+    ],
+    "image": {
+      "path": "images/planes/b-2a-1989.webp",
+      "caption": "诺斯罗普 B-2「幽灵」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Northrop_Grumman_B-2_Spirit",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Northrop Grumman B-2 Spirit",
+        "url": "https://en.wikipedia.org/wiki/Northrop_Grumman_B-2_Spirit"
+      }
+    ],
+    "description": "飞翼隐身的战略轰炸机，把「不被发现」变成了穿透防空网的能力。"
+  },
+  {
+    "id": "f-22a-1997",
+    "name": "洛克希德·马丁 F-22A「猛禽」",
+    "nativeName": "Lockheed Martin F-22A Raptor",
+    "country": "USA",
+    "year": 1997,
+    "role": "stealth",
+    "status": "service",
+    "tier": "A",
+    "built": 195,
+    "performance": {
+      "maxSpeedKmh": 2414,
+      "cruiseKmh": 1963,
+      "rangeKm": 2960,
+      "ceilingM": 19812,
+      "climbMs": 330,
+      "thrustToWeight": 1.08
+    },
+    "powerplant": {
+      "name": "普惠 F119-PW-100 涡扇",
+      "count": 2,
+      "thrustKn": 156
+    },
+    "armament": {
+      "guns": "1 × 20mm 机炮",
+      "gunCaliberMm": 20,
+      "hardpoints": 4,
+      "payloadKg": 2720,
+      "missiles": "AIM-120 / AIM-9（内置弹舱）"
+    },
+    "weight": {
+      "emptyKg": 19700,
+      "maxTakeoffKg": 38000
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 13.6,
+      "lengthM": 18.9,
+      "heightM": 5.1
+    },
+    "features": [
+      "超音速巡航（不开加力）",
+      "推力矢量＋隐身＋有源相控阵",
+      "空战交换比极高"
+    ],
+    "image": {
+      "path": "images/planes/f-22a-1997.webp",
+      "caption": "洛克希德·马丁 F-22A「猛禽」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Lockheed Martin F-22 Raptor",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor"
+      }
+    ],
+    "description": "第一架把隐身、超音速巡航与超机动整合在一起的第五代战斗机。"
+  },
+  {
+    "id": "f-35a-2006",
+    "name": "洛克希德·马丁 F-35A「闪电Ⅱ」",
+    "nativeName": "Lockheed Martin F-35A Lightning II",
+    "country": "USA",
+    "year": 2006,
+    "role": "stealth",
+    "status": "service",
+    "tier": "A",
+    "built": 1000,
+    "performance": {
+      "maxSpeedKmh": 1931,
+      "cruiseKmh": 900,
+      "rangeKm": 2800,
+      "ceilingM": 15240,
+      "climbMs": 200,
+      "thrustToWeight": 0.61
+    },
+    "powerplant": {
+      "name": "普惠 F135-PW-100 涡扇",
+      "count": 1,
+      "thrustKn": 191
+    },
+    "armament": {
+      "guns": "1 × 25mm 机炮（外挂吊舱）",
+      "gunCaliberMm": 25,
+      "hardpoints": 10,
+      "payloadKg": 8160,
+      "missiles": "AIM-120 / AIM-9X / JDAM"
+    },
+    "weight": {
+      "emptyKg": 13290,
+      "maxTakeoffKg": 31750
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 10.7,
+      "lengthM": 15.7,
+      "heightM": 4.4
+    },
+    "features": [
+      "传感器融合与头盔显示",
+      "隐身＋电子战＋网络中心战",
+      "A/B/C 三型覆盖空军、陆战队与海军"
+    ],
+    "image": {
+      "path": "images/planes/f-35a-2006.webp",
+      "caption": "洛克希德·马丁 F-35A「闪电Ⅱ」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Lockheed Martin F-35 Lightning II",
+        "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
+      }
+    ],
+    "description": "以信息优势为核心的多用途隐身战斗机，产量已超过千架。"
+  },
+  {
+    "id": "j-10a-1998",
+    "name": "歼-10A「猛龙」",
+    "nativeName": "Chengdu J-10A",
+    "country": "CHN",
+    "year": 1998,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 500,
+    "performance": {
+      "maxSpeedKmh": 2345,
+      "cruiseKmh": 950,
+      "rangeKm": 3380,
+      "ceilingM": 18000,
+      "climbMs": 300,
+      "thrustToWeight": 0.94
+    },
+    "powerplant": {
+      "name": "土星 AL-31FN / 涡扇-10",
+      "count": 1,
+      "thrustKn": 132
+    },
+    "armament": {
+      "guns": "1 × 23mm 机炮",
+      "gunCaliberMm": 23,
+      "hardpoints": 11,
+      "payloadKg": 7000,
+      "missiles": "霹雳-8 / 霹雳-12"
+    },
+    "weight": {
+      "emptyKg": 9750,
+      "maxTakeoffKg": 19300
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 9.75,
+      "lengthM": 16.4,
+      "heightM": 5.4
+    },
+    "features": [
+      "鸭式布局＋电传操纵",
+      "中国首款自主研制的第三代战斗机",
+      "持续改进出 B/C 等型号"
+    ],
+    "image": {
+      "path": "images/planes/j-10a-1998.webp",
+      "caption": "歼-10A「猛龙」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Chengdu_J-10",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Chengdu J-10",
+        "url": "https://en.wikipedia.org/wiki/Chengdu_J-10"
+      }
+    ],
+    "description": "中国航空工业的转折点，鸭式布局带来出色的瞬时机动能力。"
+  },
+  {
+    "id": "j-20-2011",
+    "name": "歼-20「威龙」",
+    "nativeName": "Chengdu J-20",
+    "country": "CHN",
+    "year": 2011,
+    "role": "stealth",
+    "status": "service",
+    "tier": "A",
+    "built": 200,
+    "performance": {
+      "maxSpeedKmh": 2100,
+      "cruiseKmh": 1500,
+      "rangeKm": 5500,
+      "ceilingM": 20000,
+      "climbMs": 300,
+      "thrustToWeight": 0.85
+    },
+    "powerplant": {
+      "name": "涡扇-10C / 涡扇-15",
+      "count": 2,
+      "thrustKn": 147
+    },
+    "armament": {
+      "gunCaliberMm": 0,
+      "hardpoints": 6,
+      "payloadKg": 8000,
+      "missiles": "霹雳-15 / 霹雳-10（内置弹舱）"
+    },
+    "weight": {
+      "emptyKg": 17000,
+      "maxTakeoffKg": 37000
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 13.0,
+      "lengthM": 20.4,
+      "heightM": 4.45
+    },
+    "features": [
+      "鸭式＋升力体布局，兼顾隐身与机动",
+      "内置弹舱携带远程空空导弹",
+      "中国首款第五代战斗机"
+    ],
+    "image": {
+      "path": "images/planes/j-20-2011.webp",
+      "caption": "歼-20「威龙」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Chengdu_J-20",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Chengdu J-20",
+        "url": "https://en.wikipedia.org/wiki/Chengdu_J-20"
+      }
+    ],
+    "description": "中国第五代重型隐身战斗机，用独特的气动布局追求隐身与超机动的平衡。"
+  },
+  {
+    "id": "su-57-2010",
+    "name": "苏霍伊 Su-57「重罪犯」",
+    "nativeName": "Sukhoi Su-57",
+    "country": "RUS",
+    "year": 2010,
+    "role": "stealth",
+    "status": "service",
+    "tier": "A",
+    "built": 32,
+    "performance": {
+      "maxSpeedKmh": 2130,
+      "cruiseKmh": 1450,
+      "rangeKm": 3500,
+      "ceilingM": 20000,
+      "climbMs": 350,
+      "thrustToWeight": 1.02
+    },
+    "powerplant": {
+      "name": "土星 AL-41F1 涡扇",
+      "count": 2,
+      "thrustKn": 147
+    },
+    "armament": {
+      "guns": "1 × 30mm 机炮",
+      "gunCaliberMm": 30,
+      "hardpoints": 6,
+      "payloadKg": 10000,
+      "missiles": "R-77 / R-74 / 匕首"
+    },
+    "weight": {
+      "emptyKg": 18000,
+      "maxTakeoffKg": 35000
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 14.1,
+      "lengthM": 20.1,
+      "heightM": 4.6
+    },
+    "features": [
+      "三维推力矢量喷口",
+      "翼身融合＋内置弹舱",
+      "强调超机动与多用途"
+    ],
+    "image": {
+      "path": "images/planes/su-57-2010.webp",
+      "caption": "苏霍伊 Su-57「重罪犯」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Sukhoi_Su-57",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Sukhoi Su-57",
+        "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-57"
+      }
+    ],
+    "description": "俄罗斯第五代战斗机，延续苏霍伊对超机动的执着，隐身设计相对克制。"
+  },
+  {
+    "id": "rafale-1986",
+    "name": "达索「阵风」",
+    "nativeName": "Dassault Rafale",
+    "country": "FRA",
+    "year": 1986,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 200,
+    "performance": {
+      "maxSpeedKmh": 1912,
+      "cruiseKmh": 900,
+      "rangeKm": 3700,
+      "ceilingM": 15240,
+      "climbMs": 300,
+      "thrustToWeight": 0.68
+    },
+    "powerplant": {
+      "name": "斯奈克玛 M88 涡扇",
+      "count": 2,
+      "thrustKn": 75
+    },
+    "armament": {
+      "guns": "1 × 30mm 机炮",
+      "gunCaliberMm": 30,
+      "hardpoints": 14,
+      "payloadKg": 9500,
+      "missiles": "MICA / 流星 / 风暴阴影"
+    },
+    "weight": {
+      "emptyKg": 10300,
+      "maxTakeoffKg": 24500
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 10.9,
+      "lengthM": 15.3,
+      "heightM": 5.3
+    },
+    "features": [
+      "空海兼顾的「全能」战斗机",
+      "前翼＋三角翼布局",
+      "可挂核巡航导弹执行战略任务"
+    ],
+    "image": {
+      "path": "images/planes/rafale-1986.webp",
+      "caption": "达索「阵风」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Dassault_Rafale",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Dassault Rafale",
+        "url": "https://en.wikipedia.org/wiki/Dassault_Rafale"
+      }
+    ],
+    "description": "法国独立研制的多用途战斗机，把制空、对地、反舰与核打击装进同一机体。"
+  },
+  {
+    "id": "eurofighter-1994",
+    "name": "「台风」战斗机",
+    "nativeName": "Eurofighter Typhoon",
+    "country": "EUR",
+    "year": 1994,
+    "role": "fighter",
+    "status": "service",
+    "tier": "A",
+    "built": 570,
+    "performance": {
+      "maxSpeedKmh": 2495,
+      "cruiseKmh": 1000,
+      "rangeKm": 2900,
+      "ceilingM": 19812,
+      "climbMs": 315,
+      "thrustToWeight": 0.95
+    },
+    "powerplant": {
+      "name": "欧洲喷气 EJ200 涡扇",
+      "count": 2,
+      "thrustKn": 90
+    },
+    "armament": {
+      "guns": "1 × 27mm 机炮",
+      "gunCaliberMm": 27,
+      "hardpoints": 13,
+      "payloadKg": 9000,
+      "missiles": "流星 / IRIS-T / 铺路石"
+    },
+    "weight": {
+      "emptyKg": 11000,
+      "maxTakeoffKg": 23500
+    },
+    "crew": {
+      "count": 1
+    },
+    "dimensions": {
+      "spanM": 10.95,
+      "lengthM": 15.96,
+      "heightM": 5.28
+    },
+    "features": [
+      "鸭式三角翼，瞬时盘旋能力极强",
+      "英德意西四国联合研制",
+      "超音速巡航能力（有限）"
+    ],
+    "image": {
+      "path": "images/planes/eurofighter-1994.webp",
+      "caption": "「台风」战斗机 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Eurofighter Typhoon",
+        "url": "https://en.wikipedia.org/wiki/Eurofighter_Typhoon"
+      }
+    ],
+    "description": "欧洲四国联合研制的制空战斗机，以高速与高机动性见长。"
+  },
+  {
+    "id": "an-225-1988",
+    "name": "安东诺夫 An-225「梦想」",
+    "nativeName": "Antonov An-225 Mriya",
+    "country": "UKR",
+    "year": 1988,
+    "endYear": 2022,
+    "role": "transport",
+    "status": "retired",
+    "tier": "A",
+    "built": 1,
+    "performance": {
+      "maxSpeedKmh": 850,
+      "cruiseKmh": 800,
+      "rangeKm": 15400,
+      "ceilingM": 11000,
+      "climbMs": 10,
+      "thrustToWeight": 0.23
+    },
+    "powerplant": {
+      "name": "进步 D-18T 涡扇",
+      "count": 6,
+      "thrustKn": 229
+    },
+    "armament": {
+      "payloadKg": 250000
+    },
+    "weight": {
+      "emptyKg": 285000,
+      "maxTakeoffKg": 640000
+    },
+    "crew": {
+      "count": 6
+    },
+    "dimensions": {
+      "spanM": 88.4,
+      "lengthM": 84.0,
+      "heightM": 18.1
+    },
+    "features": [
+      "史上最大、最重的飞机",
+      "最大载重 250 吨",
+      "2022 年毁于战火"
+    ],
+    "image": {
+      "path": "images/planes/an-225-1988.webp",
+      "caption": "安东诺夫 An-225「梦想」 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Antonov An-225 Mriya",
+        "url": "https://en.wikipedia.org/wiki/Antonov_An-225_Mriya"
+      }
+    ],
+    "description": "为运输航天飞机而生的六发巨兽，曾承载过人类空运史上最重的单件货物。"
+  },
+  {
+    "id": "b747-1969",
+    "name": "波音 747-400",
+    "nativeName": "Boeing 747-400",
+    "country": "USA",
+    "year": 1969,
+    "role": "airliner",
+    "status": "service",
+    "tier": "A",
+    "built": 1574,
+    "performance": {
+      "maxSpeedKmh": 988,
+      "cruiseKmh": 913,
+      "rangeKm": 13450,
+      "ceilingM": 13700,
+      "climbMs": 10,
+      "thrustToWeight": 0.27
+    },
+    "powerplant": {
+      "name": "普惠 PW4000 / 罗罗 RB211 涡扇",
+      "count": 4,
+      "thrustKn": 252
+    },
+    "armament": {},
+    "weight": {
+      "emptyKg": 178800,
+      "maxTakeoffKg": 396890
+    },
+    "crew": {
+      "count": 2
+    },
+    "dimensions": {
+      "spanM": 64.4,
+      "lengthM": 70.6,
+      "heightM": 19.4
+    },
+    "features": [
+      "双层客舱的「空中女王」",
+      "四发远程宽体客机",
+      "1970 年投入航线，改变了国际旅行"
+    ],
+    "image": {
+      "path": "images/planes/b747-1969.webp",
+      "caption": "波音 747-400 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Boeing_747",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Boeing 747",
+        "url": "https://en.wikipedia.org/wiki/Boeing_747"
+      }
+    ],
+    "description": "第一架真正意义上的巨型客机，把跨洋飞行变成大众消费。"
+  },
+  {
+    "id": "a380-2005",
+    "name": "空客 A380-800",
+    "nativeName": "Airbus A380-800",
+    "country": "EUR",
+    "year": 2005,
+    "role": "airliner",
+    "status": "service",
+    "tier": "A",
+    "built": 251,
+    "performance": {
+      "maxSpeedKmh": 1020,
+      "cruiseKmh": 903,
+      "rangeKm": 15200,
+      "ceilingM": 13100,
+      "climbMs": 9,
+      "thrustToWeight": 0.23
+    },
+    "powerplant": {
+      "name": "罗罗 Trent 900 / 发动机联盟 GP7200",
+      "count": 4,
+      "thrustKn": 311
+    },
+    "armament": {},
+    "weight": {
+      "emptyKg": 276800,
+      "maxTakeoffKg": 575000
+    },
+    "crew": {
+      "count": 2
+    },
+    "dimensions": {
+      "spanM": 79.75,
+      "lengthM": 72.7,
+      "heightM": 24.1
+    },
+    "features": [
+      "全球最大客机，双层全通客舱",
+      "最大载客约 850 人",
+      "2021 年停产"
+    ],
+    "image": {
+      "path": "images/planes/a380-2005.webp",
+      "caption": "空客 A380-800 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Airbus_A380",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Airbus A380",
+        "url": "https://en.wikipedia.org/wiki/Airbus_A380"
+      }
+    ],
+    "description": "以「枢纽到枢纽」理念打造的巨无霸，最终败给了点对点航线的潮流。"
+  },
+  {
+    "id": "concorde-1969",
+    "name": "协和式客机",
+    "nativeName": "Concorde",
+    "country": "GBR",
+    "year": 1969,
+    "endYear": 2003,
+    "role": "airliner",
+    "status": "retired",
+    "tier": "A",
+    "built": 20,
+    "performance": {
+      "maxSpeedKmh": 2179,
+      "cruiseKmh": 2179,
+      "rangeKm": 7250,
+      "ceilingM": 18300,
+      "climbMs": 25,
+      "thrustToWeight": 0.37
+    },
+    "powerplant": {
+      "name": "罗罗/斯奈克玛「奥林巴斯」593 加力涡喷",
+      "count": 4,
+      "thrustKn": 169
+    },
+    "armament": {},
+    "weight": {
+      "emptyKg": 78700,
+      "maxTakeoffKg": 187000
+    },
+    "crew": {
+      "count": 3
+    },
+    "dimensions": {
+      "spanM": 25.6,
+      "lengthM": 61.7,
+      "heightM": 12.2
+    },
+    "features": [
+      "唯一长期运营的超音速客机",
+      "2 马赫巡航，伦敦—纽约约 3.5 小时",
+      "油耗与噪声导致商业失败"
+    ],
+    "image": {
+      "path": "images/planes/concorde-1969.webp",
+      "caption": "协和式客机 · AI 写实示意图",
+      "source": "https://en.wikipedia.org/wiki/Concorde",
+      "license": "AI 生成图（非真实历史照片）",
+      "author": "AI 生成 · 基于公开型号资料"
+    },
+    "references": [
+      {
+        "label": "Wikipedia: Concorde",
+        "url": "https://en.wikipedia.org/wiki/Concorde"
+      }
+    ],
+    "description": "航空史上最优雅的工程冒险：用两倍音速载客，也用巨额亏损写下结局。"
+  }
+]
